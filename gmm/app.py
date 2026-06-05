@@ -7,7 +7,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.mixture import GaussianMixture
 
 # Load Dataset
-df = pd.read_csv("data/Mall_Customers.csv")
+df = pd.read_csv("Mall_Customers.csv")
 
 # Select Features
 X = df[
